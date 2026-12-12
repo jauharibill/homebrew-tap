@@ -1,7 +1,6 @@
 class Tokmon < Formula
   desc "Terminal dashboard and MCP server for AI token usage, cost and limits"
   homepage "https://tokmon.bill.web.id"
-  version "0.4.0"
   license "MIT"
 
   on_macos do

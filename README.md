@@ -14,7 +14,7 @@ The formula installs the prebuilt release binary for macOS or Linux (arm64, amd6
 
 1. In the tokmon repo, tag the release and run `sh scripts/release.sh vX.Y.Z`.
 2. Create the GitHub release with `dist/*.tar.gz` and `dist/checksums.txt`.
-3. Here, update `version` and each `url` and `sha256` in `Formula/tokmon.rb` from
+3. Here, update each `url` and `sha256` in `Formula/tokmon.rb` from
    `checksums.txt`.
 4. Run `brew audit --strict jauharibill/tap/tokmon` and
    `brew install --formula jauharibill/tap/tokmon && brew test tokmon`.
