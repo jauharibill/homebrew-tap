@@ -1,27 +1,27 @@
 class Aswap < Formula
-  desc "Move a Claude Code session to your next account when one hits its usage limit"
+  desc "Move a coding-agent session to your next account when one hits its usage limit"
   homepage "https://github.com/jauharibill/aswap"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/jauharibill/aswap/releases/download/v0.2.0/aswap_0.2.0_darwin_arm64.tar.gz"
-      sha256 "c0814e5fe0c91b14279c2921656ab0312b76b9cda7a9aed4d717b43c07abcaa2"
+      url "https://github.com/jauharibill/aswap/releases/download/v0.3.0/aswap_0.3.0_darwin_arm64.tar.gz"
+      sha256 "f24907036f6af9211c1b33f3e7451bbc9fc5d322222969498db13fc42f96c4a0"
     end
     on_intel do
-      url "https://github.com/jauharibill/aswap/releases/download/v0.2.0/aswap_0.2.0_darwin_amd64.tar.gz"
-      sha256 "370dfcb3fa61f5cef6359d7627247b6aec1202fa8d6015532a85efe9fec70dfe"
+      url "https://github.com/jauharibill/aswap/releases/download/v0.3.0/aswap_0.3.0_darwin_amd64.tar.gz"
+      sha256 "db07ca95247cb4d9b7bd80280283f155ee4684efb7b28c79dff6de5d63ce4be2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/jauharibill/aswap/releases/download/v0.2.0/aswap_0.2.0_linux_arm64.tar.gz"
-      sha256 "7142658092b2f6e116a18ddd0e1e8b41d4a4ee26d3e2af3955893259c74e1c74"
+      url "https://github.com/jauharibill/aswap/releases/download/v0.3.0/aswap_0.3.0_linux_arm64.tar.gz"
+      sha256 "6571514dd1886fb29b49c812355bf56c8b782da0d0dc674126188e763573f278"
     end
     on_intel do
-      url "https://github.com/jauharibill/aswap/releases/download/v0.2.0/aswap_0.2.0_linux_amd64.tar.gz"
-      sha256 "2e35eca891c356cc132c7a9e4c6b6fa1625847888532b13236a7b1890e8b841e"
+      url "https://github.com/jauharibill/aswap/releases/download/v0.3.0/aswap_0.3.0_linux_amd64.tar.gz"
+      sha256 "f114029779834683837b2b253e60c5b95de70d885f4c06e47e70ca31610c3b4d"
     end
   end
 
