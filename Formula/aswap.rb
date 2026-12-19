@@ -5,23 +5,23 @@ class Aswap < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/jauharibill/aswap/releases/download/v0.13.0/aswap_0.13.0_darwin_arm64.tar.gz"
-      sha256 "c892eef4134a168a116b60279176356cb1405072a1456dd8bc7271dabfed0c58"
+      url "https://github.com/jauharibill/aswap/releases/download/v0.14.0/aswap_0.14.0_darwin_arm64.tar.gz"
+      sha256 "6811fe6ef5b19607019a1bfe5a426f3a2e6ce1ec8a4ad85668242e8191d85ece"
     end
     on_intel do
-      url "https://github.com/jauharibill/aswap/releases/download/v0.13.0/aswap_0.13.0_darwin_amd64.tar.gz"
-      sha256 "68bfdad9c46c7f62c82e8940cc1f56f5caa94cb58c0ed6dbc76918ced9b08332"
+      url "https://github.com/jauharibill/aswap/releases/download/v0.14.0/aswap_0.14.0_darwin_amd64.tar.gz"
+      sha256 "9290392419d366f398e516b80b8d9eb3785b369dc1a4d95a2dff180e6dfecce9"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/jauharibill/aswap/releases/download/v0.13.0/aswap_0.13.0_linux_arm64.tar.gz"
-      sha256 "bb21ee8ddf3f7346e1f977fc9580e7087faba811c71193ab99c2b41fb4443e88"
+      url "https://github.com/jauharibill/aswap/releases/download/v0.14.0/aswap_0.14.0_linux_arm64.tar.gz"
+      sha256 "bbe90b056de2e2312c91d827a9c351eeb7433715c94203e5d4eb052e1d340d5d"
     end
     on_intel do
-      url "https://github.com/jauharibill/aswap/releases/download/v0.13.0/aswap_0.13.0_linux_amd64.tar.gz"
-      sha256 "c67f57c1fae7ed262ad5e4b4fcda33a57dfe5b653c2cd1e3db04071964e550ca"
+      url "https://github.com/jauharibill/aswap/releases/download/v0.14.0/aswap_0.14.0_linux_amd64.tar.gz"
+      sha256 "96ead814728d7222c15fc85c6c837a36ff5330a2b7b6d306b55ccb3edbcef50d"
     end
   end
 
