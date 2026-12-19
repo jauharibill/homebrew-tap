@@ -5,23 +5,23 @@ class Tokmon < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/jauharibill/tokmon/releases/download/v0.8.1/tokmon_0.8.1_darwin_arm64.tar.gz"
-      sha256 "7720bb9410a93ac057b97a7270353e35a877ca0b17bb2a6b76f7f0ded248ba11"
+      url "https://github.com/jauharibill/tokmon/releases/download/v0.9.0/tokmon_0.9.0_darwin_arm64.tar.gz"
+      sha256 "661ce0e8f09c586a1e37f2a48c59d10dfd09bfba420ca23ee2cc2a07f9963c8e"
     end
     on_intel do
-      url "https://github.com/jauharibill/tokmon/releases/download/v0.8.1/tokmon_0.8.1_darwin_amd64.tar.gz"
-      sha256 "19386b68b2ad66d4f7f1be80d03f2fe02018feb7a3ed1614089ee809fb03f174"
+      url "https://github.com/jauharibill/tokmon/releases/download/v0.9.0/tokmon_0.9.0_darwin_amd64.tar.gz"
+      sha256 "8a0978be6f1555d71a2100d9b2401436b2ac16195dee45f7b1e75d3ef34598fb"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/jauharibill/tokmon/releases/download/v0.8.1/tokmon_0.8.1_linux_arm64.tar.gz"
-      sha256 "0ef20601793d5c994b4e4c0f8b65d2b415cedb62e6f85dab8a35ae68fe8016ba"
+      url "https://github.com/jauharibill/tokmon/releases/download/v0.9.0/tokmon_0.9.0_linux_arm64.tar.gz"
+      sha256 "875e0c839b22c024b419b05ecc65bbb6480527f37dab8d4121daeb35ce1be763"
     end
     on_intel do
-      url "https://github.com/jauharibill/tokmon/releases/download/v0.8.1/tokmon_0.8.1_linux_amd64.tar.gz"
-      sha256 "5bee3decb0933da79b57d31071b8e0455eb6d378f2b0a69910c7a00f14440dff"
+      url "https://github.com/jauharibill/tokmon/releases/download/v0.9.0/tokmon_0.9.0_linux_amd64.tar.gz"
+      sha256 "11d8d5e4f6e09c2b7f5a11d566561ca3e36c465cde259948f7e5c80fabb9448c"
     end
   end
 
