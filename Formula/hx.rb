@@ -5,8 +5,8 @@ class Hx < Formula
   sha256 "463aa7a086ad0fe6ba14b0708a87f4863302c99849f412db572dd2bdc525aeba"
   license "MIT"
 
-  depends_on :linux
   depends_on arch: :x86_64
+  depends_on :linux
 
   def install
     bin.install "hx"
