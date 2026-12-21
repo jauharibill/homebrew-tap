@@ -1,6 +1,6 @@
 class Hx < Formula
-  desc "Lean multi-model agent harness with CLI and chat channels"
-  homepage "https://github.com/jauharibill/hx"
+  desc "Hermes alternative built in Rust: agent CLI with chat channels"
+  homepage "https://helix.bill.web.id"
   url "https://github.com/jauharibill/hx/releases/download/v0.5.0/hx_0.5.0_linux_amd64.tar.gz"
   sha256 "463aa7a086ad0fe6ba14b0708a87f4863302c99849f412db572dd2bdc525aeba"
   license "MIT"
