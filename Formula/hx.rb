@@ -1,8 +1,8 @@
 class Hx < Formula
   desc "Hermes alternative built in Rust: agent CLI with chat channels"
   homepage "https://helix.bill.web.id"
-  url "https://github.com/jauharibill/hx/releases/download/v0.17.1/hx_0.17.1_linux_amd64.tar.gz"
-  sha256 "ce4531df8296b32867cf3761ca3533290c3fce214127e504e4a27a607a77b0c7"
+  url "https://github.com/jauharibill/hx/releases/download/v0.18.0/hx_0.18.0_linux_amd64.tar.gz"
+  sha256 "5f796e4fc42f01b05eac7d3d829aa44a081ccd19a9b127672bb1f9b0369eaf0d"
   license "MIT"
 
   depends_on arch: :x86_64
@@ -13,6 +13,6 @@ class Hx < Formula
   end
 
   test do
-    assert_match "hx 0.17.1", shell_output("#{bin}/hx --version")
+    assert_match "hx 0.18.0", shell_output("#{bin}/hx --version")
   end
 end
