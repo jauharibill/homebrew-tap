@@ -1,8 +1,8 @@
 class Hx < Formula
   desc "Lightweight coding agent with chat channels, in one Rust binary"
   homepage "https://helix.bill.web.id"
-  url "https://github.com/jauharibill/hx/releases/download/v0.24.0/hx_0.24.0_linux_amd64.tar.gz"
-  sha256 "3077ef939ac6c0b0e4863af9b029e551d06968db9f52db4572da0cb4bb15adf1"
+  url "https://github.com/jauharibill/hx/releases/download/v0.26.0/hx_0.26.0_linux_amd64.tar.gz"
+  sha256 "e75d9cd76c353c5d004d4be9e051ee7593f1fcb0e637de0f8a0d6c94374b40ac"
   license "MIT"
 
   depends_on arch: :x86_64
@@ -13,6 +13,6 @@ class Hx < Formula
   end
 
   test do
-    assert_match "hx 0.24.0", shell_output("#{bin}/hx --version")
+    assert_match "hx 0.26.0", shell_output("#{bin}/hx --version")
   end
 end
